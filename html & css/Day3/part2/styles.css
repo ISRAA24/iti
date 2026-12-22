@@ -1,0 +1,122 @@
+body {
+    max-width: 1000px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+
+.sad {
+    width: 100px;
+    height: 100px;
+    transition: width 1s, height 1s, transform 1s;
+}
+
+.sad:hover {
+    width: 200px;
+    height: 200px;
+    transform: rotate(360deg);
+}
+
+
+.photo2 {
+    height: 120px;
+}
+
+.smiley {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    animation: roll 3s linear infinite alternate;
+}
+
+@keyframes roll {
+    from {
+        left: 0;
+        width: 60px;
+        height: 60px;
+        transform: rotate(0deg);
+    }
+
+    to {
+        left: calc(100% - 120px);
+        width: 120px;
+        height: 120px;
+        transform: rotate(360deg);
+    }
+}
+
+
+.tiger {
+    display: block;
+    width: 150px;
+}
+
+.photo3,
+.photo4 {
+    padding: 20px 0;
+    cursor: pointer;
+}
+
+
+.photo3 {
+    container-type: inline-size;
+}
+
+.mover {
+    width: 150px;
+    transition: transform 3s linear 0.5s;
+}
+
+.photo3 .tiger {
+    transition: transform 0.5s;
+}
+
+.photo3:hover .mover {
+    transform: translateX(calc(100cqw - 100%));
+}
+
+.photo3:hover .tiger {
+    transform: rotateY(180deg);
+}
+
+
+.photo4 .tiger {
+    position: relative;
+    left: 0;
+    animation: tiger 7s linear infinite;
+    animation-play-state: paused;
+}
+
+.photo4:hover .tiger {
+    animation-play-state: running;
+}
+
+@keyframes tiger {
+    0% {
+        left: 0;
+        transform: rotateY(0deg);
+    }
+
+    7% {
+        left: 0;
+        transform: rotateY(180deg);
+    }
+
+    50% {
+        left: calc(100% - 150px);
+        transform: rotateY(180deg);
+    }
+
+   
+    57% {
+        left: calc(100% - 150px);
+        transform: rotateY(0deg);
+    }
+
+
+    100% {
+        left: 0;
+        transform: rotateY(0deg);
+    }
+
+    
+}

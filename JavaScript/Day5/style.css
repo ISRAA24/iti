@@ -1,0 +1,74 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+section {
+  border-bottom: 1px solid #aaa;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* ---------- 1) Calculator ---------- */
+#calc {
+  background-color: gray;
+  border: 4px outset #555;
+  padding: 4px;
+}
+
+#calc th {
+  background-color: #777;
+  color: white;
+  padding: 4px;
+}
+
+#calc button {
+  width: 60px;
+  height: 30px;
+  cursor: pointer;
+}
+
+#display {
+  width: 180px;
+  height: 24px;
+  font-size: 16px;
+  text-align: right;
+}
+
+/* ---------- 2) Gallery ---------- */
+#photo {
+  border: 2px solid #333;
+}
+
+/* ---------- 4) Form ---------- */
+#formSection {
+  background-color: #f6cb66;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+}
+
+#formTable td {
+  padding: 4px;
+}
+
+#dataTable {
+  margin-top: 15px;
+  width: 80%;
+  border: 3px double #5a3d00;
+  border-collapse: collapse;
+}
+
+#dataTable th,
+#dataTable td {
+  border: 1px solid #5a3d00;
+  padding: 4px;
+  text-align: center;
+  font-family: "Courier New", monospace;
+}

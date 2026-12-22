@@ -1,0 +1,86 @@
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+
+header {
+  background: #14213d;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem 2rem;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.3rem 0.7rem;
+}
+nav a:hover { background: #f2a900; color: #14213d; }
+
+/* Centered page content */
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+h1, h2, h3, main p { text-align: center; }
+
+/* Images and SVG */
+img, svg { max-width: 100%; height: auto; }
+main svg { display: block; margin: 1.5rem auto; }
+
+/* Courses */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+.course-card {
+  border: 2px solid #c5cfdf;
+  padding: 1rem;
+  text-align: center;
+}
+.course-card img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.course-card dt { font-weight: bold; }
+.course-card dd { margin: 0 0 0.5rem; }
+.math-box { overflow-x: auto; }
+
+/* Forms */
+form { max-width: 600px; margin: 0 auto; }
+.field { margin-bottom: 1rem; }
+label, .label-text { display: block; }
+.choice { display: inline-block; margin-right: 1rem; }
+.hint { display: block; font-size: 0.875rem; }
+.req { color: #b42318; }
+input[type="text"], input[type="email"], input[type="tel"], input[type="date"],
+input[type="number"], input[type="file"], select, textarea {
+  width: 100%;
+  padding: 0.5rem;
+}
+#send-inquiry:hover { background: #f2a900; }
+
+footer {
+  background: #14213d;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+}

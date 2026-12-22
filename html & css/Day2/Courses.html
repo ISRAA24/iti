@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp Academy - Courses</title>
+    <link rel="icon" href="resources/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="resources/styles.css">
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="SkillUp academy.html"><img src="resources/logo.svg" alt="" width="40" height="40">SkillUp
+            Academy</a>
+        <nav>
+            <ul>
+                <li><a href="SkillUp academy.html">Home</a></li>
+                <li><a href="Registeration.html">Registeration</a></li>
+                <li><a href="Courses.html">Courses</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 id="page-title">Our Courses</h1>
+        <p>SkillUp Academy offers short, practical training programs in web development, data analysis and design.
+            Pick a course, choose your start date, and learn with mentors who work in the field.</p>
+        <p>Choose the program that matches your goals. Each course combines weekly live sessions with project work.</p>
+
+        <section aria-labelledby="programs-heading">
+            <h2 id="programs-heading">Programs</h2>
+            <div class="course-grid">
+                <article class="course-card">
+                    <img src="resources/web.jfif" alt="Web Development Foundations course image" width="300"
+                        height="200">
+                    <h3>Web Development Foundations</h3>
+                    <p>Build responsive websites with HTML, CSS and JavaScript, from first page to published portfolio.
+                    </p>
+                    <dl>
+                        <dt>Duration</dt>
+                        <dd>12 weeks</dd>
+                        <dt>Target audience</dt>
+                        <dd>Beginners and career changers</dd>
+                    </dl>
+                </article>
+                <article class="course-card">
+                    <img src="resources/data.jfif" alt="Data Analysis Essentials course image" width="300"
+                        height="200">
+                    <h3>Data Analysis Essentials</h3>
+                    <p>Learn to clean, visualize and analyze data with Python, Pandas and Matplotlib.</p>
+                    <dl>
+                        <dt>Duration</dt>
+                        <dd>10 weeks</dd>
+                        <dt>Target audience</dt>
+                        <dd>Beginners and professionals seeking data skills</dd>
+                    </dl>
+                    <h3>Math Formulas</h3>
+                    <div class="math-box">
+                        
+                
+                        <math display="block">
+                            <mrow>
+                                <mi>f</mi>
+                                <mo>(</mo>
+                                <mi>x</mi>
+                                <mo>)</mo>
+                                <mo>=</mo>
+                                <mfrac>
+                                    <mrow>
+                                        <mn>1</mn>
+                                    </mrow>
+                                    <mrow>
+                                        <mn>1</mn>
+                                        <mo>+</mo>
+                                        <msup>
+                                            <mi>x</mi>
+                                            <mn>2</mn>
+                                        </msup>
+                                    </mrow>
+                                </mfrac>
+                            </mrow>
+                        </math>
+
+
+                        <math display="block">
+                            <mtable columnalign="right left" rowspacing="1em">
+                                <mtr>
+                                    <mtd>
+                                        <mtext>Mean</mtext>
+                                    </mtd>
+                                    <mtd>
+                                        <mo>=</mo>
+                                        <mfrac>
+                                            <mrow>
+                                                <msub>
+                                                    <mi>x</mi>
+                                                    <mn>1</mn>
+                                                </msub>
+                                                <mo>+</mo>
+                                                <msub>
+                                                    <mi>x</mi>
+                                                    <mn>2</mn>
+                                                </msub>
+                                                <mo>+</mo>
+                                                <msub>
+                                                    <mi>x</mi>
+                                                    <mn>3</mn>
+                                                </msub>
+                                            </mrow>
+                                            <mn>3</mn>
+                                        </mfrac>
+                                    </mtd>
+                                </mtr>
+                                <mtr>
+                                    <mtd>
+                                        <mtext>Percentage</mtext>
+                                    </mtd>
+                                    <mtd>
+                                        <mo>=</mo>
+                                        <mfrac>
+                                            <mtext>Part</mtext>
+                                            <mtext>Total</mtext>
+                                        </mfrac>
+                                        <mo>x</mo>
+                                        <mn>100</mn>
+                                    </mtd>
+                                </mtr>
+                            </mtable>
+                        </math>
+                    </div>
+
+                </article>
+                <article class="course-card">
+                    <img src="resources/ui.jfif" alt="UI/UX Design Basics course image" width="300"
+                        height="200">
+                    <h3>UI/UX Design Basics</h3>
+                    <p>Design user-friendly interfaces and experiences with Figma, wireframes and prototypes.</p>
+                    <dl>
+                        <dt>Duration</dt>
+                        <dd>8 weeks</dd>
+                        <dt>Target audience</dt>
+                        <dd>Beginners and aspiring designers</dd>
+                    </dl>
+            </div>
+        </section>
+
+
+        <section aria-labelledby="inquiry-heading">
+            <h2 id="inquiry-heading">Course inquiry</h2>
+            <form id="inquiry-form" action="#" method="post">
+                <div class="field">
+                    <label for="inq-course">Course <span class="req">*</span></label>
+                    <select id="inq-course" name="course" required>
+                        <option value="">Select a course</option>
+                        <option>Web Development Foundations</option>
+                        <option>Data Analysis Essentials</option>
+                        <option>UI/UX Design Basics</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="inq-name">Your name </label>
+                    <input type="text" id="inq-name" name="name" required minlength="3" maxlength="60"
+                        autocomplete="name">
+                </div>
+                <div class="field">
+                    <label for="inq-email">Email </label>
+                    <input type="email" id="inq-email" name="email" required autocomplete="email">
+                </div>
+                <div class="field">
+                    <label for="inq-question">Your question </label>
+                    <span class="hint" id="inq-hint">10 to 300 characters.</span>
+                    <textarea id="inq-question" name="question" rows="4" cols="40" required minlength="10"
+                        maxlength="300" aria-describedby="inq-hint"></textarea>
+                </div>
+                <button type="submit" id="send-inquiry">Send question</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 SkillUp Academy. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

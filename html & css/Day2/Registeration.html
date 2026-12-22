@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp Academy - Registeration</title>
+    <link rel="icon" href="resources/logo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="resources/styles.css">
+
+</head>
+
+<body>
+    <header>
+        <a class="brand" href="SkillUp academy.html"><img src="resources/logo.svg" alt="" width="40" height="40">SkillUp
+            Academy</a>
+        <nav>
+            <ul>
+                <li><a href="SkillUp academy.html">Home</a></li>
+                <li><a href="Registeration.html">Registeration</a></li>
+                <li><a href="Courses.html">Courses</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <main>
+        <h1>Register for a course</h1>
+        <p>Complete the form below. Fields marked <span class="req">*</span> are required.</p>
+
+        <form id="registration-form" action="#" method="post" enctype="multipart/form-data">
+
+            <fieldset>
+                <legend>1. Personal information</legend>
+                <div class="field">
+                    <label for="full-name">Full name <span class="req">*</span></label>
+                    <input type="text" id="full-name" name="fullName" required minlength="3" maxlength="60"
+                        pattern="[\p{L} .'\-]{3,60}" title="Use 3 to 60 letters, spaces, apostrophes or hyphens"
+                        autocomplete="name" aria-describedby="name-hint">
+                </div>
+                <div class="field">
+                    <label for="email">Email address <span class="req">*</span></label>
+                    <input type="email" id="email" name="email" required autocomplete="email"
+                        placeholder="name@example.com">
+                </div>
+                <div class="field">
+                    <label for="phone">Phone number <span class="req">*</span></label>
+                    <span class="hint" id="phone-hint">11 digits.</span>
+                    <input type="tel" id="phone" name="phone" required pattern="[0-9]{11}"
+                        title="Enter 11 digits" autocomplete="tel"
+                        aria-describedby="phone-hint">
+                </div>
+                <div class="field">
+                    <label for="birth-date">Birth date <span class="req">*</span></label>
+                    <span class="hint" id="birth-hint">You must be at least 16 years old.</span>
+                    <input type="date" id="birth-date" name="birthDate" required min="1950-01-01" max="2010-12-31"
+                        aria-describedby="birth-hint">
+                </div>
+                <div class="field" role="radiogroup" aria-labelledby="contact-label">
+                    <span class="label-text" id="contact-label">Preferred contact method <span
+                            class="req">*</span></span>
+                    <label class="choice"><input type="radio" name="contact" value="email" required> Email</label>
+                    <label class="choice"><input type="radio" name="contact" value="phone"> Phone call</label>
+                    <label class="choice"><input type="radio" name="contact" value="whatsapp"> WhatsApp</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Training details</legend>
+                <div class="field">
+                    <label for="track">Training track <span class="req">*</span></label>
+                    <select id="track" name="track" required>
+                        <option value="">Select a track</option>
+                            <option value="web">Web Development Foundations (12 weeks)</option>
+                            <option value="data">Data Analysis Essentials (10 weeks)</option>
+                            <option value="uiux">UI/UX Design Basics (8 weeks)</option>
+                        
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="start-date">Preferred start date <span class="req">*</span></label>
+                    <input type="date" id="start-date" name="startDate" required min="2026-12-14" max="2027-06-30"
+                        aria-describedby="start-hint">
+                </div>
+                <div class="field">
+                    <label for="time-slot">Available study time <span class="req">*</span></label>
+                    <select id="time-slot" name="timeSlot" required>
+                        <option value="">Select a time of day</option>
+                        <option value="morning">Morning (8:00 to 12:00)</option>
+                        <option value="afternoon">Afternoon (12:00 to 17:00)</option>
+                        <option value="evening">Evening (17:00 to 21:00)</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="hours">Study hours per week <span class="req">*</span></label>
+                    <span class="hint" id="hours-hint">Enter a number from 2 to 40.</span>
+                    <input type="number" id="hours" name="hoursPerWeek" required min="2" max="40" step="1" value="6"
+                        aria-describedby="hours-hint">
+                </div>
+                <div class="field" role="group" aria-labelledby="days-label">
+                    <span class="label-text" id="days-label">Days you can attend <span
+                            class="optional">(optional)</span></span>
+                    <label class="choice"><input type="checkbox" name="days" value="sun"> Sun</label>
+                    <label class="choice"><input type="checkbox" name="days" value="mon"> Mon</label>
+                    <label class="choice"><input type="checkbox" name="days" value="tue"> Tue</label>
+                    <label class="choice"><input type="checkbox" name="days" value="wed"> Wed</label>
+                    <label class="choice"><input type="checkbox" name="days" value="thu"> Thu</label>
+                    <label class="choice"><input type="checkbox" name="days" value="sat"> Sat</label>
+                </div>
+                <div class="field" role="radiogroup" aria-labelledby="level-label">
+                    <span class="label-text" id="level-label">Current level <span class="req">*</span></span>
+                    <label class="choice"><input type="radio" name="level" value="beginner" required> Beginner</label>
+                    <label class="choice"><input type="radio" name="level" value="intermediate"> Intermediate</label>
+                    <label class="choice"><input type="radio" name="level" value="advanced"> Advanced</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Skills and motivation</legend>
+                <div class="field">
+                    <label for="skills">Your main skill <span class="optional">(optional)</span></label>
+                    <span class="hint" id="skills-hint">Pick a suggestion or type your own.</span>
+                    <input type="text" id="skills" name="skill" list="skill-list" maxlength="40"
+                        aria-describedby="skills-hint">
+                    <datalist id="skill-list">
+                        <option value="HTML and CSS"></option>
+                        <option value="JavaScript"></option>
+                        <option value="Python"></option>
+                        <option value="Excel"></option>
+                        <option value="SQL"></option>
+                        <option value="Graphic design"></option>
+                        <option value="Communication"></option>
+                    </datalist>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Documents and agreement</legend>
+                <div class="field">
+                    <label for="cv">Upload your CV <span class="req">*</span></label>
+                    <span class="hint" id="cv-hint">PDF, DOC or DOCX file.</span>
+                    <input type="file" id="cv" name="cv" required accept=".pdf,.doc,.docx" aria-describedby="cv-hint">
+                </div>
+            </fieldset>
+
+            <p>
+                <button type="submit">Submit registration</button>
+                <button type="reset">Reset form</button>
+            </p>
+        </form>
+    </main>
+    <footer>
+        <p>&copy; 2024 SkillUp Academy. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

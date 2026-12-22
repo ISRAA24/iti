@@ -1,0 +1,84 @@
+body {
+  font-family: "Apple Chancery", "Monotype Corsiva", cursive;
+  font-style: italic;
+}
+#header{
+    text-align: center;
+    background-color: red;
+    padding: 20px;
+    
+}
+#loginform{
+    background-color: rgb(147, 139, 139);
+    border: 3px dashed #000000;
+    padding: 3px 4px;
+    
+}
+input[type="text"] {
+	background-color: yellow;
+}
+input[type="text"]:hover {
+    background-color: rgb(133, 7, 20);
+}
+input[type="password"]:active {
+    background-color: rgb(133, 7, 20);
+}
+button:hover {
+    background-color: rgb(133, 7, 20);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+}
+#linksbar{
+    float: left;
+    background-color: rgb(147, 139, 139);
+    width:25%
+}
+#linksbar>h2{
+    background-color: rgb(147, 139, 139);
+    margin: 0px;
+    align-items: flex-start;
+    
+}
+#linksbar>ul{
+    background-color: rgb(147, 139, 139);
+    list-style: none;
+    margin-top: 12px;
+    margin-left: 30px;
+    padding: 0px;
+    
+
+}
+
+.menu-item a{
+    background-color: pink;
+    color:red;
+    text-decoration: none;
+}
+#content{
+    background-color:pink;
+    width: 75%;
+    float:left;
+    
+}
+#aboutus{
+    color:red
+}
+
+#content h2 {
+	margin: none;
+    display: inline-block;
+}
+#content p {
+    font-weight: bold;
+}
+#titles {
+	display: flex;
+	padding: 3px;
+}
+
+#titles p {
+	margin: 0;
+	border: 2px solid black;
+	padding: 4px 5px;
+}
