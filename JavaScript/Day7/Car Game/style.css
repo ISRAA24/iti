@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #2f5d3a;
+  color: #fff;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+#road {
+  position: relative; 
+  width: 299px;
+  height: min(600px, 80vh);
+  overflow: hidden;
+  background: url("./Picture1.jpg") repeat-y;
+}
+
+#car {
+  position: absolute;
+  width: 75px;
+  height: 136px;
+  left: 207px; 
+  top: calc(100% - 156px);
+}
