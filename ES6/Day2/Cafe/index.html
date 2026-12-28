@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café cart</title>
+  <style>
+    body { font-family: Georgia, serif; max-width: 28rem; margin: 2rem auto; padding: 0 1rem; background: #f3f7f4; color: #1d3129; }
+    .drink { display: flex; gap: .5rem; align-items: center; margin-bottom: .5rem; }
+    .drink span { flex: 1; }
+    button { font: inherit; padding: .35rem .8rem; border: 1px solid #1d3129; background: #fff; color: inherit; cursor: pointer; }
+    #lines { padding: 0; list-style: none; border-top: 2px dashed #1d3129; padding-top: .75rem; min-height: 3rem; }
+  </style>
+</head>
+<body>
+  <h1>Café cart</h1>
+
+  <div class="drink">
+    <span>Tea, 25 EGP</span>
+    <button data-action="add" data-name="Tea" data-price="25">Add</button>
+    <button data-action="remove" data-name="Tea">Remove</button>
+  </div>
+  <div class="drink">
+    <span>Coffee, 40 EGP</span>
+    <button data-action="add" data-name="Coffee" data-price="40">Add</button>
+    <button data-action="remove" data-name="Coffee">Remove</button>
+  </div>
+
+  <ul id="lines"></ul>
+  <p>Total: <output id="bill">0</output> EGP</p>
+
+  <button id="checks">Run checks</button>
+  <pre id="results" aria-live="polite"></pre>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
