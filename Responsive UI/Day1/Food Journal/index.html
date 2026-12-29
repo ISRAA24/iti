@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Journal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+
+    <!-- Sidebar -->
+    <header class="sidebar">
+      <a class="logo" href="#">Food<br>Journal</a>
+      <button class="menu-btn" onclick="document.querySelector('.sidebar').classList.toggle('open')">☰</button>
+      <nav>
+        <ul>
+          <li><a href="#" aria-current="page"><span class="icon">🏠</span> Home</a></li>
+          <li><a href="#"><span class="icon">📖</span> Recipes</a></li>
+          <li><a href="#"><span class="icon">🧭</span> Tips</a></li>
+          <li><a href="#"><span class="icon">💼</span> Plans</a></li>
+          <li><a href="#"><span class="icon">✉</span> Contact</a></li>
+        </ul>
+      </nav>
+      <section class="tags">
+        <h2>Tags</h2>
+        <ul>
+          <li><a href="#">Breakfast</a></li>
+          <li><a href="#">Healthy</a></li>
+          <li><a href="#">Vegan</a></li>
+          <li><a href="#">Desserts</a></li>
+        </ul>
+      </section>
+      <section class="about">
+        <h2>About</h2>
+        <p>A food blog sharing easy recipes and cooking tips.</p>
+        <a href="#">Learn More →</a>
+      </section>
+    </header>
+
+    <main>
+      <section class="hero">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="images/bread.jpg">
+          <img src="images/fruit.jpg" alt="Food">
+        </picture>
+        <div class="caption wide">
+          <h1>Bake your Bread at Home</h1>
+          <p>Easy homemade recipes and baking tips.</p>
+        </div>
+        <div class="caption small">
+          <h1>Healthy Food, Happy Life</h1>
+          <p>Simple recipes for every day.</p>
+        </div>
+      </section>
+
+      <nav class="categories">
+        <a href="#">Healthy Recipes</a>
+        <a href="#">Baking</a>
+        <a href="#">Quick Meals</a>
+        <a href="#">Seasonal</a>
+      </nav>
+
+      <section class="newsletter">
+        <p>✉ Get weekly recipes and cooking tips!</p>
+        <form>
+          <input type="email" placeholder="Enter your email...">
+          <button>Subscribe</button>
+        </form>
+      </section>
+
+      <section class="featured">
+        <h2>Featured Post</h2>
+        <article class="card">
+          <img src="images/chef.jpg" alt="Home cook">
+          <h3>Easy Homemade Tips</h3>
+          <p>Tips to make your cooking faster and easier.</p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Latest Recipes</h2>
+        <div class="cards">
+          <article class="card">
+            <img src="images/brownies.jpg" alt="Chocolate Brownies">
+            <h3>Chocolate Brownies</h3>
+            <p>Rich, fudgy, and easy brownies.</p>
+            <footer><span>Apr 10, 2026</span> <a href="#">Read More →</a></footer>
+          </article>
+          <article class="card">
+            <img src="images/salad.jpg" alt="Chicken Salad">
+            <h3>Chicken Salad</h3>
+            <p>A light salad with grilled chicken.</p>
+            <footer><span>Apr 8, 2026</span> <a href="#">Read More →</a></footer>
+          </article>
+          <article class="card">
+            <img src="images/pancakes.jpg" alt="Fluffy Pancakes">
+            <h3>Fluffy Pancakes</h3>
+            <p>Soft pancakes for breakfast.</p>
+            <footer><span>Apr 5, 2026</span> <a href="#">Read More →</a></footer>
+          </article>
+          <article class="card">
+            <img src="images/soup.jpg" alt="Mushroom Soup">
+            <h3>Mushroom Soup</h3>
+            <p>A warm and creamy soup.</p>
+            <footer><span>Apr 2, 2026</span> <a href="#">Read More →</a></footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p>© 2026 Food Journal. All Rights Reserved.</p>
+      <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </footer>
+
+  </div>
+</body>
+</html>
