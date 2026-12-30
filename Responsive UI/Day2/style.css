@@ -1,0 +1,28 @@
+.text-main,
+.navbar .nav-link.active {
+  color: #18b0ab;
+}
+.bg-main {
+  background: #18b0ab;
+  color: #fff;
+}
+.btn-main,
+.btn-main:hover {
+  background: #13a39f;
+  color: #fff;
+}
+.carousel-item img {
+  height: 380px;
+  object-fit: cover;
+}
+.price {
+  width: 76px;
+  height: 76px;
+  font-size: 12px;
+  line-height: 1.3;
+  padding-top: 12px;
+}
+footer {
+  background: #2f3338;
+  color: #bbb;
+}
