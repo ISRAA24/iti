@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Tea",
+    "priceEGP": 25
+  },
+  {
+    "name": "Coffee",
+    "priceEGP": 40
+  },
+  {
+    "name": "Water",
+    "priceEGP": 5
+  }
+]

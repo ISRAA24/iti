@@ -10,7 +10,7 @@ export default class Cart {
 
   remove(name) {
     const line = this.#lines.get(name);
-    if (line === undefined) return; // مش موجود: متعملش حاجة
+    if (line === undefined) return; 
     if (line.qty === 1) this.#lines.delete(name);
     else this.#lines.set(name, { price: line.price, qty: line.qty - 1 });
   }

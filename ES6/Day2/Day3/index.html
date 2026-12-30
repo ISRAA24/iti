@@ -1,11 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cafe lab · Tasks 6 and 7</title>
+<style>
+  :root { color-scheme: light dark }
+  body { font: 17px/1.5 system-ui, sans-serif; max-width: 700px; margin: 30px auto; padding: 0 16px }
+  button, input, select { font: inherit; padding: 6px 12px; margin: 3px }
+  section { border-bottom: 1px solid #888; padding-bottom: 16px }
+  pre { white-space: pre-wrap }
+</style>
 </head>
 <body>
-    <script src="script.js"></script>
+<section>
+  <h2>Task 6 · Cafe</h2>
+  <label>Menu file
+    <select id="source">
+      <option value="menu.json">Normal</option>
+      <option value="empty.json">Empty</option>
+      <option value="missing.json">Missing</option>
+      <option value="malformed.json">Malformed</option>
+      <option value="invalid.json">Invalid</option>
+    </select>
+  </label>
+  <label><input type="checkbox" id="failTip"> Fail the tip</label>
+  <button id="load">Load menu</button>
+  <p id="tip"></p>
+  <p id="status" role="status"></p>
+  <div id="menu"></div>
+  <h3>Cart</h3>
+  <ul id="cart"></ul>
+  <p id="total"></p>
+  <input id="note" placeholder="Note, e.g. No sugar">
+  <button id="checkout">Checkout</button>
+  <p id="message" role="status"></p>
+  <pre id="receipt"></pre>
+</section>
+<section>
+  <h2>Task 7 · Search</h2>
+  <button id="stale">Show the bug (stale result)</button>
+  <button id="fixed">Fixed (abort + guard)</button>
+  <p id="visible">No results</p>
+  <pre id="trace"></pre>
+</section>
+<script src="tasks.js"></script>
+<!-- <script src="./script.js"></script> -->
 </body>
 </html>
