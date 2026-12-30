@@ -165,7 +165,7 @@ a {
   gap: 16px;
 }
 
-
+/* tablet */
 @media (min-width: 600px) {
   .menu-btn,
   .featured {
@@ -186,7 +186,7 @@ a {
   }
 }
 
-
+/* desktp */
 @media (min-width: 1024px) {
   .page {
     grid-template-columns: 210px 1fr;
